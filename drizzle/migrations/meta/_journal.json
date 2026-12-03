@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795157543436,
+      "tag": "0000_curtainflow_core_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795157611354,
+      "tag": "0001_curtainflow_sample_data",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795162839905,
+      "tag": "0002_public_quote_request",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795163060929,
+      "tag": "0003_a1_feature_gap_modules",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795163096585,
+      "tag": "0004_documents_storage_policies",
+      "breakpoints": true
+    }
+  ]
+}
